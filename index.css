@@ -1,0 +1,44 @@
+
+ 
+/*universal */
+* {
+    color:palevioletred;
+}
+h1 { font-style: oblique;
+   color:blueviolet;
+    border: 10px solid black;
+    /* padding: 40px; */
+   /* padding: 20px 40px 80px 50px; */
+   padding: 30px 60px;
+   margin: 40px;
+}
+
+/* tag selector */
+p {
+    color: green;
+}
+#ks {
+    color: goldenrod;
+}
+.abc {
+    color: blue;
+}
+li:nth-child(2) {
+    color: pink;
+    font-size: 20px;
+}
+
+li:nth-child(3){
+    color: orangered;
+ font-style: italic;
+    font-size: x-large;
+}
+h1 ::after{
+    content: "written by css";
+}
+
+h1::first-letter{
+    font-size: 100px;
+    color: blue;
+}                                                                             
+ 
